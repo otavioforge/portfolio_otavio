@@ -1,0 +1,179 @@
+
+/* Configurações gerais */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #10121c;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Cabeçalho */
+
+header {
+    background-color: #191d2b;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    color: #a78bfa;
+    font-size: 25px;
+}
+
+/* Menu de navegação */
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+nav a:active {
+    color: #6841a5;
+}
+
+nav a:visited {
+    color: #c4b5fd;
+}
+
+nav a:focus-visible {
+    outline: 2px solid #a78bfa;
+    outline-offset: 5px;
+}
+
+/* Banner principal */
+
+.banner {
+    background-image: linear-gradient(135deg, #202b55, #6841a5);
+    background-position: center;
+    background-size: cover;
+    padding: 100px 40px;
+    text-align: center;
+}
+
+.banner h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.banner p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* Seção sobre */
+
+.sobre {
+    background-color: #191d2b;
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.sobre h2,
+.projetos h2,
+.contato h2 {
+    font-size: 30px;
+    color: #a78bfa;
+    margin-bottom: 30px;
+}
+
+.sobre p {
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+/* Seção de projetos */
+
+.projetos {
+    background-color: #10121c;
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.projetos-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.projeto-card {
+    background-color: #191d2b;
+    border: 1px solid #39345c;
+    border-radius: 12px;
+    padding: 30px;
+    width: 350px;
+    transition: 0.3s;
+    text-decoration: none;
+    color: white;
+    display: block;
+}
+
+.projeto-card:hover {
+    transform: translateY(-8px);
+    border-color: #a78bfa;
+}
+
+.projeto-card h3 {
+    color: #a78bfa;
+    font-size: 22px;
+}
+
+.projeto-card p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.projeto-card span {
+    display: inline-block;
+    background-color: #30264f;
+    color: #c4b5fd;
+    padding: 8px 15px;
+    border-radius: 20px;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+/* Seção de contato */
+
+.contato {
+    background-color: #191d2b;
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.contato p {
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: 15px auto;
+}
+
+/* Rodapé */
+
+footer {
+    background-color: #0b0d14;
+    padding: 20px;
+    text-align: center;
+    color: #aaaaaa;
+    font-size: 14px;
+}
